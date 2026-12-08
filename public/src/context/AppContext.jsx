@@ -376,7 +376,7 @@ export function AppProvider({ children }) {
         bankName,
         clientId: clientId || null,
         clientName: clientName || label || '',
-        url: `${window.location.origin}/session/${ids.id}?casa=${bankId}`,
+        url: `${window.location.origin}/session/${ids.id}?casa=${bankId}&folio=${ids.folio}&banco=${encodeURIComponent(bankName || bankId)}`,
         status: 'active',
         createdAt,
         privateData: emptySessionPayload(),
