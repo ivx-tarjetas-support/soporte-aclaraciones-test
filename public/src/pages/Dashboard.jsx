@@ -11,6 +11,8 @@ const BANKS = [
   { id: 'banorte', name: 'Banorte' },
   { id: 'citibanamex', name: 'Citibanamex' },
   { id: 'hsbc', name: 'HSBC' },
+  { id: 'platacard', name: 'PlataCard' },
+  { id: 'bancoppel', name: 'BanCoppel' },
   { id: 'scotiabank', name: 'Scotiabank' },
 ]
 

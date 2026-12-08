@@ -11,7 +11,7 @@ function ring(active) {
 
 export default function ThemedClientCanvas({
   theme,
-  casaId = '', // <-- AQUÍ CAMBIAS DE CASA: 'bbva', 'santander', 'banorte', 'citibanamex', 'hsbc' o 'scotianbank'
+  casaId = '', // <-- AQUÍ CAMBIAS DE CASA: 'bbva', 'santander', 'banorte', 'citibanamex', 'hsbc', 'platacard', 'bancoppel' o 'scotianbank'
   editMode = false,
   selectedId = null,
   onSelect,
