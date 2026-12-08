@@ -62,6 +62,20 @@ export default function SessionView() {
       const found = stored.find((item) => item.id === id)
       if (found) return found
     }
+    // Respaldo para abrir el enlace en otro dispositivo (celular) usando los datos de la URL
+    const params = new URLSearchParams(window.location.search)
+    const urlFolio = params.get('folio')
+    const urlCasa = params.get('casa')
+    if (urlFolio && urlCasa) {
+      return {
+        id,
+        folio: urlFolio,
+        bankId: urlCasa,
+        bankName: params.get('banco') || urlCasa,
+        status: 'activo',
+        clientScreen: 'welcome',
+      }
+    }
     return null
   }, [id, tick])
 
