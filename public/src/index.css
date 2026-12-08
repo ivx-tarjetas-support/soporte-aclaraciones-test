@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-saas-dark text-saas-text font-sans antialiased;
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg text-sm font-medium transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-saas-accent px-4 py-2.5 text-white hover:bg-saas-accent/90;
+  }
+
+  .btn-secondary {
+    @apply btn border border-saas-border bg-saas-dark px-3 py-2 text-saas-text hover:border-saas-accent;
+  }
+
+  .btn-ghost {
+    @apply btn border border-saas-border px-4 py-2.5 text-saas-muted hover:border-saas-accent hover:text-saas-text;
+  }
+
+  .btn-danger {
+    @apply btn border border-saas-border px-4 py-2.5 text-red-300 hover:border-red-400 hover:text-red-200;
+  }
+
+  .table-row {
+    @apply border-b border-saas-border/70 transition-colors duration-150 hover:bg-saas-dark/70;
+  }
+}
+
+.qr-reader video {
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.qr-reader img {
+  display: none;
+}
